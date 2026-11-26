@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "c-torch"
+version = "1.0.0"
+description = "Mini PyTorch-like autograd library, CPU/phone friendly, pure implementation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "irfan" }]
+keywords = ["autograd", "neural-network", "cpu", "deep-learning", "pytorch-like"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = ["numpy"]
+
+[project.urls]
+Homepage = "https://github.com/irfanModz73/c-torch"
+
+[tool.setuptools]
+package-dir = { c_torch = "src" }
+packages = ["c_torch"]
+
+[tool.setuptools.package-data]
+c_torch = ["py.typed"]
